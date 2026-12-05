@@ -1,0 +1,338 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roamers — Citizen Home</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b8e8f4819089e04e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent-cobalt': '#3B4CCA',
+        'accent-coral': '#FF5A4E',
+        'success': '#15803D',
+        'warning': '#B45309',
+        'light-primary': '#00685D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#008376',
+        'light-on-primary-container': '#F4FFFB',
+        'light-secondary': '#41655F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C3EBE2',
+        'light-on-secondary-container': '#476B65',
+        'light-tertiary': '#91462C',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#B05E41',
+        'light-on-tertiary-container': '#FFFBFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F6FAF8',
+        'light-on-background': '#171D1B',
+        'light-surface': '#F6FAF8',
+        'light-surface-dim': '#D6DBD9',
+        'light-surface-bright': '#F6FAF8',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F5F2',
+        'light-surface-container': '#EAEFEC',
+        'light-surface-container-high': '#E4E9E7',
+        'light-surface-container-highest': '#DFE4E1',
+        'light-on-surface': '#171D1B',
+        'light-surface-variant': '#D8E5E1',
+        'light-on-surface-variant': '#3D4946',
+        'light-outline': '#6D7A77',
+        'light-outline-variant': '#BCC9C5',
+        'light-inverse-surface': '#2C3130',
+        'light-inverse-on-surface': '#EDF2EF',
+        'light-inverse-primary': '#70D8C8',
+        'dark-primary': '#70D8C8',
+        'dark-on-primary': '#003731',
+        'dark-primary-container': '#32A192',
+        'dark-on-primary-container': '#000F0C',
+        'dark-secondary': '#A8CEC6',
+        'dark-on-secondary': '#103631',
+        'dark-secondary-container': '#2B4F49',
+        'dark-on-secondary-container': '#9AC0B8',
+        'dark-tertiary': '#FFB59C',
+        'dark-on-tertiary': '#591C05',
+        'dark-tertiary-container': '#D2795B',
+        'dark-on-tertiary-container': '#1E0400',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F1413',
+        'dark-on-background': '#DFE4E1',
+        'dark-surface': '#0F1413',
+        'dark-surface-dim': '#0F1413',
+        'dark-surface-bright': '#353A39',
+        'dark-surface-container-lowest': '#0A0F0E',
+        'dark-surface-container-low': '#171D1B',
+        'dark-surface-container': '#1B211F',
+        'dark-surface-container-high': '#262B2A',
+        'dark-surface-container-highest': '#313634',
+        'dark-on-surface': '#DFE4E1',
+        'dark-surface-variant': '#3D4946',
+        'dark-on-surface-variant': '#BCC9C5',
+        'dark-outline': '#879390',
+        'dark-outline-variant': '#3D4946',
+        'dark-inverse-surface': '#DFE4E1',
+        'dark-inverse-on-surface': '#2C3130',
+        'dark-inverse-primary': '#006B5F',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[390px] mx-auto bg-light-surface dark:bg-dark-surface flex flex-col">
+
+    <!-- Top App Header -->
+    <header class="sticky top-0 z-20 bg-light-surface dark:bg-dark-surface border-b border-light-outline-variant dark:border-dark-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-md">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBd-XnLlOfSw_kMU5mnW6cnrdgjl611TwhnvgwKI9sULB0kL145FB-W_jjQqOe0isr4lG9VZXvlPrm4Ya7do-N-fNwOQQ7Wva6Zp0k3y0MGQ-SGophwz1ui33Fosq5gw9BL6vtDRfsJ6rJjuix3x7jdWNUqpBed0e43cijZEBC9cKBtnxYHbEdWrufRosxWdkNp3abOUFxRORRfJ-fasD5WDcD0pj2juVe8oKYgCSexVZN_79k-tlLCUYJe" alt="Roamers" class="h-9 w-16 object-contain bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest rounded border border-light-outline-variant dark:border-dark-outline-variant" data-stitch-original-src="532b40bb8fed270f===../../uploads/logo-3fd520.jpg">
+        <div class="flex flex-col">
+          <h1 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Hi, Nithish</h1>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Puducherry • 3 officials nearby</span>
+        </div>
+      </div>
+
+      <a href="../profile-settings/ProfileSettings.html" aria-label="Open profile and account settings" class="inline-flex items-center justify-center rounded-full border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary hover:dark:border-dark-primary transition-colors duration-state-change ease-state-change">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDMfGRfedSsvMmT21msxJyqt-IkC9EcgBZj4GOaLR7yQzGkyLyUnPzd3-6Mm0fJiOQZo2MtZBYrnd9hdW7Nhrv51VKRJ-fr_T5k5DW2j9UK6zokzV65RirIl7DNWp5je2XA1T9BiKVSo6wpR0n9c4e8WBwrnDXwZZKjbNpkwb7a9qizioo14VyodUzvwgw9zgTmYTiDKL1GdqIygRXVNmN8TpE98jmwsjvG_pO0PksPf2xCZvH1zXuqPA" alt="Nithish profile" class="w-10 h-10 rounded-full object-cover" data-stitch-original-src="00926aaf01936d89===../../images/commuter_avatar.jpg">
+      </a>
+    </header>
+
+    <!-- Main Home Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Camera-First Hero Action Card -->
+      <article class="w-full rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-start justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary-container dark:text-dark-on-primary-container">Find. Rectify. Solve.</span>
+            <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-primary dark:text-dark-on-primary text-balance">Spot a road issue?</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary-container dark:text-dark-on-primary-container text-pretty">
+              Snap a photo with GPS &amp; Google Maps pin. Officials within 10–20 km verify &amp; reward ₹1–₹10.
+            </p>
+          </div>
+          <span class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container shrink-0">
+            <span class="material-symbols-outlined text-[24px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">photo_camera</span>
+          </span>
+        </div>
+
+        <a href="../camera-report-v4/CameraReportMapSheet.html" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[44px] px-gutter-xl py-gutter-md rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest text-light-primary dark:text-dark-primary hover:bg-light-secondary-container hover:dark:bg-dark-secondary-container transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">add_a_photo</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Capture Road Issue</span>
+        </a>
+      </article>
+
+      <!-- Quick-Access Summary Grid: Rewards + Report Status -->
+      <section aria-label="Rewards and report status summary" class="grid grid-cols-2 gap-gutter-sm items-stretch">
+        <!-- COMPONENT: card-interactive -->
+        <a href="../rewards-wallet/RewardsStatus.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-sm hover:bg-light-surface-container-low hover:dark:bg-dark-surface-container-low transition-colors duration-state-change ease-state-change">
+          <div class="flex items-center justify-between">
+            <span class="material-symbols-outlined text-[20px] text-success" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">account_balance_wallet</span>
+            <span class="material-symbols-outlined text-[16px] text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">chevron_right</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md text-success tabular-nums">₹64</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Rewards • 9 verified</span>
+          </div>
+        </a>
+
+        <!-- COMPONENT: card-interactive -->
+        <a href="../rewards-wallet/RewardsStatus.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-sm hover:bg-light-surface-container-low hover:dark:bg-dark-surface-container-low transition-colors duration-state-change ease-state-change">
+          <div class="flex items-center justify-between">
+            <span class="material-symbols-outlined text-[20px] text-light-primary dark:text-dark-primary" aria-hidden="true">fact_check</span>
+            <span class="material-symbols-outlined text-[16px] text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">chevron_right</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface tabular-nums">12 Reports</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">2 pending • 1 rejected</span>
+          </div>
+        </a>
+      </section>
+
+      <!-- Recent Reports Section -->
+      <section aria-label="Recent road reports" class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Recent Reports</h2>
+          <a href="../rewards-wallet/RewardsStatus.html" class="inline-flex items-center gap-gutter-xs text-light-primary dark:text-dark-primary">
+            <span data-design-text-token="label-md" class="font-label text-label-md">View All</span>
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <!-- Recent Item 1 (links to Report Detail) -->
+        <a href="../report-detail/ReportDetail.html" class="w-full rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md flex items-center gap-gutter-md hover:bg-light-surface-container-low hover:dark:bg-dark-surface-container-low transition-colors duration-state-change ease-state-change">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrC-Jd7I8yK9NE4DAtrVm6LMnKB_T-2_Ldhv1f0JrSYMCTZJfkCbgG98xUOsX-gm2Lh5u1WaMgRTlDnDDQ4v4Zx-A1xLmoNXQ21lAI3GSXyMxTOMVOuSFrHtVkIDFpD-MsOXbquJYI-aGWwQEoarzWN2UZMsw0sjWkJGZDIU17Lgy0_X8x5fmDobEZ8nZZILib2QMqOHK8c3PvfRqL4WbYqltWNvc1SAspxvyMij21eeTKjhRmkDk2ABbVYaXw" alt="Pothole on Anna Salai" class="w-16 h-16 rounded object-cover border border-light-outline-variant dark:border-dark-outline-variant shrink-0" data-stitch-original-src="cbb470275cecf939===../../images/road_pothole_photo.jpg">
+          <div class="flex-1 min-w-0 flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">#RMR-4821</span>
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container">
+                <span class="material-symbols-outlined text-[12px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">verified</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">Verified</span>
+              </span>
+            </div>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Pothole • Anna Salai</h3>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-success tabular-nums">+₹8 Reward • Official 11.2 km</span>
+          </div>
+        </a>
+
+        <!-- Recent Item 2 -->
+        <a href="../rewards-wallet/RewardsStatus.html" class="w-full rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md flex items-center justify-between gap-gutter-md hover:bg-light-surface-container-low hover:dark:bg-dark-surface-container-low transition-colors duration-state-change ease-state-change">
+          <div class="flex items-center gap-gutter-md">
+            <span class="inline-flex items-center justify-center w-12 h-12 rounded bg-light-surface-container-low dark:bg-dark-surface-container-low text-warning border border-light-outline-variant dark:border-dark-outline-variant shrink-0">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">schedule</span>
+            </span>
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">#RMR-4819 • Kamaraj Rd</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Waterlogging</h3>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">Not Verified Yet • Est. ₹3–₹8</span>
+            </div>
+          </div>
+          <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">chevron_right</span>
+        </a>
+      </section>
+
+    </main>
+
+    <!-- Bottom Navigation Shell -->
+    <nav aria-label="Primary navigation" class="sticky bottom-0 z-20 bg-light-surface dark:bg-dark-surface border-t border-light-outline-variant dark:border-dark-outline-variant px-gutter-sm py-gutter-sm grid grid-cols-4 gap-gutter-xs">
+      <a href="CitizenHome.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded text-light-primary dark:text-dark-primary">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Home</span>
+      </a>
+      <a href="../camera-report-v4/CameraReportMapSheet.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface hover:dark:text-dark-on-surface">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">photo_camera</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Camera</span>
+      </a>
+      <a href="../rewards-wallet/RewardsStatus.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface hover:dark:text-dark-on-surface">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">payments</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Rewards</span>
+      </a>
+      <a href="../profile-settings/ProfileSettings.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface hover:dark:text-dark-on-surface">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Profile</span>
+      </a>
+    </nav>
+
+  </div>
+
+
+  <script>
+    (function () {
+      function syncLinks(isDark) {
+        var links = document.querySelectorAll('a[href]');
+        links.forEach(function (a) {
+          var href = a.getAttribute('href');
+          if (!href || href.startsWith('#') || href.startsWith('http') || href.startsWith('mailto:') || href.startsWith('tel:')) return;
+          if (href.indexOf('.html') === -1) return;
+          try {
+            var parts = href.split('#');
+            var baseAndQuery = parts[0].split('?');
+            var base = baseAndQuery[0];
+            var params = new URLSearchParams(baseAndQuery[1] || '');
+            if (isDark) {
+              params.set('theme', 'dark');
+            } else {
+              params.delete('theme');
+            }
+            var qs = params.toString();
+            a.setAttribute('href', base + (qs ? '?' + qs : '') + (parts[1] ? '#' + parts[1] : ''));
+          } catch (e) {}
+        });
+      }
+
+      function applyTheme(isDark, persist) {
+        document.documentElement.classList.toggle('dark', isDark);
+        if (persist) {
+          try {
+            localStorage.setItem('roamers_theme', isDark ? 'dark' : 'light');
+          } catch (e) {}
+        }
+        syncLinks(isDark);
+      }
+
+      window.__roamersApplyTheme = applyTheme;
+
+      var isDark = false;
+      try {
+        var urlParams = new URLSearchParams(window.location.search);
+        var urlTheme = urlParams.get('theme');
+        if (urlTheme === 'dark' || urlTheme === 'light') {
+          isDark = urlTheme === 'dark';
+          try { localStorage.setItem('roamers_theme', urlTheme); } catch (e) {}
+        } else {
+          isDark = localStorage.getItem('roamers_theme') === 'dark';
+        }
+      } catch (e) {}
+
+      applyTheme(isDark, false);
+    })();
+  </script>
+</body></html>

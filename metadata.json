@@ -1,0 +1,6 @@
+{
+  "name": "Roamers",
+  "description": "Find. Rectify. Solve. Report road issues with GPS and camera evidence, and earn ₹1–₹10 UPI rewards once verified by nearby officials.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

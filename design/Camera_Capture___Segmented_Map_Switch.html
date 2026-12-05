@@ -1,0 +1,403 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Citizen Camera Capture — Roamers</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b8e8f4819089e04e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent-cobalt': '#3B4CCA',
+        'accent-coral': '#FF5A4E',
+        'success': '#15803D',
+        'warning': '#B45309',
+        'light-primary': '#00685D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#008376',
+        'light-on-primary-container': '#F4FFFB',
+        'light-secondary': '#41655F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C3EBE2',
+        'light-on-secondary-container': '#476B65',
+        'light-tertiary': '#91462C',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#B05E41',
+        'light-on-tertiary-container': '#FFFBFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F6FAF8',
+        'light-on-background': '#171D1B',
+        'light-surface': '#F6FAF8',
+        'light-surface-dim': '#D6DBD9',
+        'light-surface-bright': '#F6FAF8',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F5F2',
+        'light-surface-container': '#EAEFEC',
+        'light-surface-container-high': '#E4E9E7',
+        'light-surface-container-highest': '#DFE4E1',
+        'light-on-surface': '#171D1B',
+        'light-surface-variant': '#D8E5E1',
+        'light-on-surface-variant': '#3D4946',
+        'light-outline': '#6D7A77',
+        'light-outline-variant': '#BCC9C5',
+        'light-inverse-surface': '#2C3130',
+        'light-inverse-on-surface': '#EDF2EF',
+        'light-inverse-primary': '#70D8C8',
+        'dark-primary': '#70D8C8',
+        'dark-on-primary': '#003731',
+        'dark-primary-container': '#32A192',
+        'dark-on-primary-container': '#000F0C',
+        'dark-secondary': '#A8CEC6',
+        'dark-on-secondary': '#103631',
+        'dark-secondary-container': '#2B4F49',
+        'dark-on-secondary-container': '#9AC0B8',
+        'dark-tertiary': '#FFB59C',
+        'dark-on-tertiary': '#591C05',
+        'dark-tertiary-container': '#D2795B',
+        'dark-on-tertiary-container': '#1E0400',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F1413',
+        'dark-on-background': '#DFE4E1',
+        'dark-surface': '#0F1413',
+        'dark-surface-dim': '#0F1413',
+        'dark-surface-bright': '#353A39',
+        'dark-surface-container-lowest': '#0A0F0E',
+        'dark-surface-container-low': '#171D1B',
+        'dark-surface-container': '#1B211F',
+        'dark-surface-container-high': '#262B2A',
+        'dark-surface-container-highest': '#313634',
+        'dark-on-surface': '#DFE4E1',
+        'dark-surface-variant': '#3D4946',
+        'dark-on-surface-variant': '#BCC9C5',
+        'dark-outline': '#879390',
+        'dark-outline-variant': '#3D4946',
+        'dark-inverse-surface': '#DFE4E1',
+        'dark-inverse-on-surface': '#2C3130',
+        'dark-inverse-primary': '#006B5F',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-inverse-surface text-light-inverse-on-surface font-body antialiased">
+  <div class="relative min-h-screen max-w-[390px] mx-auto bg-light-inverse-surface flex flex-col justify-between overflow-hidden">
+
+    <!-- Full-Bleed Live Camera Feed -->
+    <img src="https://lh3.googleusercontent.com/aida/ALJJyrC-Jd7I8yK9NE4DAtrVm6LMnKB_T-2_Ldhv1f0JrSYMCTZJfkCbgG98xUOsX-gm2Lh5u1WaMgRTlDnDDQ4v4Zx-A1xLmoNXQ21lAI3GSXyMxTOMVOuSFrHtVkIDFpD-MsOXbquJYI-aGWwQEoarzWN2UZMsw0sjWkJGZDIU17Lgy0_X8x5fmDobEZ8nZZILib2QMqOHK8c3PvfRqL4WbYqltWNvc1SAspxvyMij21eeTKjhRmkDk2ABbVYaXw" alt="Live camera view of pothole on Anna Salai, Puducherry" class="absolute inset-0 w-full h-full object-cover" data-stitch-original-src="cbb470275cecf939===../../images/road_pothole_photo.jpg">
+    <div class="absolute inset-0 bg-light-inverse-surface/30 pointer-events-none"></div>
+
+    <!-- Top Camera Controls Bar -->
+    <header class="relative z-10 px-page-margin pt-gutter-lg pb-gutter-md flex items-center justify-between gap-gutter-sm">
+      <!-- COMPONENT: button-icon -->
+      <a href="../citizen-home/CitizenHome.html" data-component-id="button-icon-camera" data-component-type="button" data-component-variant="icon" aria-label="Close camera" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-inverse-surface/90 text-light-inverse-on-surface hover:bg-light-inverse-surface transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-[20px]">close</span>
+      </a>
+
+      <!-- Top Segmented Camera | Google Maps Toggle -->
+      <div role="tablist" aria-label="Viewfinder mode" class="inline-flex items-center p-1 rounded-full bg-light-inverse-surface/90 border border-dark-outline-variant">
+        <button id="seg-camera-btn" type="button" role="tab" aria-selected="true" class="inline-flex items-center gap-gutter-xs min-h-8 px-gutter-md rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[15px]" aria-hidden="true">photo_camera</span>
+          <span>Camera</span>
+        </button>
+        <button id="seg-maps-btn" type="button" role="tab" aria-selected="false" class="inline-flex items-center gap-gutter-xs min-h-8 px-gutter-md rounded-full text-dark-on-surface font-label text-label-sm transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[15px] text-accent-coral" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">location_on</span>
+          <span>Google Maps</span>
+        </button>
+      </div>
+
+      <!-- Flash Toggle -->
+      <button id="flash-toggle-btn" type="button" aria-label="Toggle flash" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-inverse-surface/90 text-light-inverse-on-surface hover:bg-light-inverse-surface transition-colors duration-state-change ease-state-change">
+        <span id="flash-icon" class="material-symbols-outlined text-[20px]">flash_auto</span>
+      </button>
+    </header>
+
+    <!-- Center Framing Reticle (Camera Mode) -->
+    <main id="camera-reticle-view" class="relative z-10 flex-1 flex flex-col items-center justify-center px-page-margin gap-gutter-md pointer-events-none">
+      <div class="w-64 h-48 border-2 border-light-inverse-on-surface/80 rounded-md flex items-center justify-center">
+        <span class="w-3 h-3 rounded-full border-2 border-light-inverse-on-surface/80"></span>
+      </div>
+      <span class="px-gutter-md py-gutter-xs rounded-full bg-light-inverse-surface/85 text-light-inverse-on-surface">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Frame the road problem clearly</span>
+      </span>
+    </main>
+
+    <!-- Full Google Maps Pin View (Maps Mode) -->
+    <section id="gmaps-full-view" class="hidden relative z-10 flex-1 flex flex-col justify-between px-page-margin py-gutter-md">
+      <div class="w-full flex-1 rounded-md overflow-hidden bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant shadow-lg flex flex-col">
+        <div class="relative flex-1 bg-light-surface-container dark:bg-dark-surface-container">
+          <svg viewBox="0 0 340 280" class="w-full h-full" aria-label="Exact location pin on Google Maps">
+            <rect width="340" height="280" fill="#E8F0ED"></rect>
+            <path d="M0 72 L340 88 M0 164 L340 150 M0 232 L340 242 M74 0 L86 280 M182 0 L168 280 M278 0 L286 280" stroke="#FFFFFF" stroke-width="10" fill="none"></path>
+            <path d="M0 116 L340 120" stroke="#00897B" stroke-width="4" stroke-dasharray="8 5" fill="none" opacity="0.45"></path>
+            <circle cx="174" cy="142" r="28" fill="#FF6B57" opacity="0.18"></circle>
+            <circle cx="174" cy="142" r="9" fill="#FF6B57" stroke="#FFFFFF" stroke-width="3"></circle>
+          </svg>
+          <span class="absolute top-3 left-3 px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest/95 dark:bg-dark-surface-container-lowest/95 text-light-on-surface dark:text-dark-on-surface font-label text-label-sm border border-light-outline-variant dark:border-dark-outline-variant">
+            10–20 km official range
+          </span>
+        </div>
+
+        <div class="p-gutter-md flex items-center justify-between gap-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest">
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Anna Salai, Puducherry</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">11.9341° N, 79.8306° E</span>
+          </div>
+          <a href="https://maps.google.com/?q=11.9341,79.8306" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs min-h-[40px] px-gutter-md rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-sm shrink-0">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">open_in_new</span>
+            <span>Open Maps</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom Camera Dock -->
+    <footer class="relative z-10 bg-light-inverse-surface/95 border-t border-dark-outline-variant px-page-margin py-gutter-lg flex flex-col gap-gutter-md">
+
+      <!-- GPS Coordinates & Reward Range -->
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div class="inline-flex items-center gap-gutter-xs text-dark-on-surface">
+          <span class="material-symbols-outlined text-[16px] text-dark-primary" aria-hidden="true">gps_fixed</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums">11.9341° N, 79.8306° E</span>
+        </div>
+
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary tabular-nums">Reward: ₹1–₹10</span>
+      </div>
+
+      <!-- Quick Issue Category Strip -->
+      <div class="flex items-center gap-gutter-xs overflow-x-auto pb-gutter-xs" role="group" aria-label="Quick issue type">
+        <button type="button" aria-pressed="true" class="cam-cat-chip shrink-0 min-h-[32px] px-gutter-md rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm">Pothole</button>
+        <button type="button" aria-pressed="false" class="cam-cat-chip shrink-0 min-h-[32px] px-gutter-md rounded-full bg-dark-surface-container-high text-dark-on-surface font-label text-label-sm">Broken Road</button>
+        <button type="button" aria-pressed="false" class="cam-cat-chip shrink-0 min-h-[32px] px-gutter-md rounded-full bg-dark-surface-container-high text-dark-on-surface font-label text-label-sm">Waterlogging</button>
+        <button type="button" aria-pressed="false" class="cam-cat-chip shrink-0 min-h-[32px] px-gutter-md rounded-full bg-dark-surface-container-high text-dark-on-surface font-label text-label-sm">Streetlight</button>
+      </div>
+
+      <!-- Shutter Controls (Default) -->
+      <div id="shutter-controls" class="flex items-center justify-around gap-gutter-md pt-gutter-xs">
+        <button type="button" aria-label="Open recent photo" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant">
+          <span class="material-symbols-outlined text-[20px]">photo_library</span>
+        </button>
+
+        <button id="capture-shutter-btn" type="button" aria-label="Capture road issue photo" class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest text-light-primary dark:text-dark-primary border-4 border-dark-primary hover:bg-light-secondary-container hover:dark:bg-dark-secondary-container transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[28px]" style="font-variation-settings: &#39;FILL&#39; 1;">photo_camera</span>
+        </button>
+
+        <button type="button" aria-label="Switch camera" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant">
+          <span class="material-symbols-outlined text-[20px]">cameraswitch</span>
+        </button>
+      </div>
+
+      <!-- Captured Confirmation Row (shown after shutter tap) -->
+      <div id="captured-actions" class="hidden grid grid-cols-2 gap-gutter-sm pt-gutter-xs">
+        <button id="cam-retake-btn" type="button" class="inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">refresh</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Retake</span>
+        </button>
+        <a href="../camera-report-v4/CameraReportMapSheet.html" class="inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md rounded-full bg-dark-primary text-dark-on-primary">
+          <span data-design-text-token="label-md" class="font-label text-label-md">Use Photo</span>
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var flashBtn = document.getElementById('flash-toggle-btn');
+      var flashIcon = document.getElementById('flash-icon');
+      var catChips = document.querySelectorAll('.cam-cat-chip');
+      var shutterBtn = document.getElementById('capture-shutter-btn');
+      var shutterControls = document.getElementById('shutter-controls');
+      var capturedActions = document.getElementById('captured-actions');
+      var retakeBtn = document.getElementById('cam-retake-btn');
+      var segCameraBtn = document.getElementById('seg-camera-btn');
+      var segMapsBtn = document.getElementById('seg-maps-btn');
+      var cameraView = document.getElementById('camera-reticle-view');
+      var mapsView = document.getElementById('gmaps-full-view');
+
+      function setMode(mode) {
+        var isMaps = mode === 'maps';
+        if (cameraView && mapsView) {
+          cameraView.classList.toggle('hidden', isMaps);
+          mapsView.classList.toggle('hidden', !isMaps);
+        }
+        if (segCameraBtn && segMapsBtn) {
+          segCameraBtn.setAttribute('aria-selected', isMaps ? 'false' : 'true');
+          segMapsBtn.setAttribute('aria-selected', isMaps ? 'true' : 'false');
+          segCameraBtn.classList.toggle('bg-dark-primary', !isMaps);
+          segCameraBtn.classList.toggle('text-dark-on-primary', !isMaps);
+          segCameraBtn.classList.toggle('text-dark-on-surface', isMaps);
+          segMapsBtn.classList.toggle('bg-dark-primary', isMaps);
+          segMapsBtn.classList.toggle('text-dark-on-primary', isMaps);
+          segMapsBtn.classList.toggle('text-dark-on-surface', !isMaps);
+        }
+      }
+
+      if (segCameraBtn) {
+        segCameraBtn.addEventListener('click', function () { setMode('camera'); });
+      }
+      if (segMapsBtn) {
+        segMapsBtn.addEventListener('click', function () { setMode('maps'); });
+      }
+
+      if (flashBtn && flashIcon) {
+        var modes = ['flash_auto', 'flash_on', 'flash_off'];
+        var idx = 0;
+        flashBtn.addEventListener('click', function () {
+          idx = (idx + 1) % modes.length;
+          flashIcon.textContent = modes[idx];
+        });
+      }
+
+      catChips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          catChips.forEach(function (c) {
+            c.setAttribute('aria-pressed', 'false');
+            c.classList.remove('bg-dark-primary', 'text-dark-on-primary');
+            c.classList.add('bg-dark-surface-container-high', 'text-dark-on-surface');
+          });
+          chip.setAttribute('aria-pressed', 'true');
+          chip.classList.remove('bg-dark-surface-container-high', 'text-dark-on-surface');
+          chip.classList.add('bg-dark-primary', 'text-dark-on-primary');
+        });
+      });
+
+      if (shutterBtn && shutterControls && capturedActions) {
+        shutterBtn.addEventListener('click', function () {
+          shutterControls.classList.add('hidden');
+          capturedActions.classList.remove('hidden');
+        });
+      }
+
+      if (retakeBtn && shutterControls && capturedActions) {
+        retakeBtn.addEventListener('click', function () {
+          capturedActions.classList.add('hidden');
+          shutterControls.classList.remove('hidden');
+        });
+      }
+    })();
+  </script>
+  <script>
+    (function () {
+      function syncLinks(isDark) {
+        var links = document.querySelectorAll('a[href]');
+        links.forEach(function (a) {
+          var href = a.getAttribute('href');
+          if (!href || href.startsWith('#') || href.startsWith('http') || href.startsWith('mailto:') || href.startsWith('tel:')) return;
+          if (href.indexOf('.html') === -1) return;
+          try {
+            var parts = href.split('#');
+            var baseAndQuery = parts[0].split('?');
+            var base = baseAndQuery[0];
+            var params = new URLSearchParams(baseAndQuery[1] || '');
+            if (isDark) {
+              params.set('theme', 'dark');
+            } else {
+              params.delete('theme');
+            }
+            var qs = params.toString();
+            a.setAttribute('href', base + (qs ? '?' + qs : '') + (parts[1] ? '#' + parts[1] : ''));
+          } catch (e) {}
+        });
+      }
+
+      function applyTheme(isDark, persist) {
+        document.documentElement.classList.toggle('dark', isDark);
+        if (persist) {
+          try {
+            localStorage.setItem('roamers_theme', isDark ? 'dark' : 'light');
+          } catch (e) {}
+        }
+        syncLinks(isDark);
+      }
+
+      window.__roamersApplyTheme = applyTheme;
+
+      var isDark = false;
+      try {
+        var urlParams = new URLSearchParams(window.location.search);
+        var urlTheme = urlParams.get('theme');
+        if (urlTheme === 'dark' || urlTheme === 'light') {
+          isDark = urlTheme === 'dark';
+          try { localStorage.setItem('roamers_theme', urlTheme); } catch (e) {}
+        } else {
+          isDark = localStorage.getItem('roamers_theme') === 'dark';
+        }
+      } catch (e) {}
+
+      applyTheme(isDark, false);
+    })();
+  </script>
+
+
+</body></html>

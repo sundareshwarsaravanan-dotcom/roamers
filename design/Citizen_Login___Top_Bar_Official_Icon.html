@@ -1,0 +1,311 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Citizen Phone Login — Roamers</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b8e8f4819089e04e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent-cobalt': '#3B4CCA',
+        'accent-coral': '#FF5A4E',
+        'success': '#15803D',
+        'warning': '#B45309',
+        'light-primary': '#00685D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#008376',
+        'light-on-primary-container': '#F4FFFB',
+        'light-secondary': '#41655F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C3EBE2',
+        'light-on-secondary-container': '#476B65',
+        'light-tertiary': '#91462C',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#B05E41',
+        'light-on-tertiary-container': '#FFFBFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F6FAF8',
+        'light-on-background': '#171D1B',
+        'light-surface': '#F6FAF8',
+        'light-surface-dim': '#D6DBD9',
+        'light-surface-bright': '#F6FAF8',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F5F2',
+        'light-surface-container': '#EAEFEC',
+        'light-surface-container-high': '#E4E9E7',
+        'light-surface-container-highest': '#DFE4E1',
+        'light-on-surface': '#171D1B',
+        'light-surface-variant': '#D8E5E1',
+        'light-on-surface-variant': '#3D4946',
+        'light-outline': '#6D7A77',
+        'light-outline-variant': '#BCC9C5',
+        'light-inverse-surface': '#2C3130',
+        'light-inverse-on-surface': '#EDF2EF',
+        'light-inverse-primary': '#70D8C8',
+        'dark-primary': '#70D8C8',
+        'dark-on-primary': '#003731',
+        'dark-primary-container': '#32A192',
+        'dark-on-primary-container': '#000F0C',
+        'dark-secondary': '#A8CEC6',
+        'dark-on-secondary': '#103631',
+        'dark-secondary-container': '#2B4F49',
+        'dark-on-secondary-container': '#9AC0B8',
+        'dark-tertiary': '#FFB59C',
+        'dark-on-tertiary': '#591C05',
+        'dark-tertiary-container': '#D2795B',
+        'dark-on-tertiary-container': '#1E0400',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F1413',
+        'dark-on-background': '#DFE4E1',
+        'dark-surface': '#0F1413',
+        'dark-surface-dim': '#0F1413',
+        'dark-surface-bright': '#353A39',
+        'dark-surface-container-lowest': '#0A0F0E',
+        'dark-surface-container-low': '#171D1B',
+        'dark-surface-container': '#1B211F',
+        'dark-surface-container-high': '#262B2A',
+        'dark-surface-container-highest': '#313634',
+        'dark-on-surface': '#DFE4E1',
+        'dark-surface-variant': '#3D4946',
+        'dark-on-surface-variant': '#BCC9C5',
+        'dark-outline': '#879390',
+        'dark-outline-variant': '#3D4946',
+        'dark-inverse-surface': '#DFE4E1',
+        'dark-inverse-on-surface': '#2C3130',
+        'dark-inverse-primary': '#006B5F',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[390px] mx-auto bg-light-surface dark:bg-dark-surface px-page-margin py-gutter-lg flex flex-col justify-between gap-gutter-lg">
+
+    <!-- Top Utility Bar -->
+    <div class="flex items-center justify-between gap-gutter-sm">
+      <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Citizen Portal</span>
+      <a href="../official-login/OfficialLogin.html" aria-label="Verified Official Login" title="Verified Official Login" class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:bg-light-secondary-container hover:dark:bg-dark-secondary-container hover:text-light-primary hover:dark:text-dark-primary transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">admin_panel_settings</span>
+      </a>
+    </div>
+
+    <!-- Brand Hero -->
+    <header class="flex flex-col items-center text-center gap-gutter-md">
+      <div class="w-full max-w-[260px] rounded-md overflow-hidden border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBd-XnLlOfSw_kMU5mnW6cnrdgjl611TwhnvgwKI9sULB0kL145FB-W_jjQqOe0isr4lG9VZXvlPrm4Ya7do-N-fNwOQQ7Wva6Zp0k3y0MGQ-SGophwz1ui33Fosq5gw9BL6vtDRfsJ6rJjuix3x7jdWNUqpBed0e43cijZEBC9cKBtnxYHbEdWrufRosxWdkNp3abOUFxRORRfJ-fasD5WDcD0pj2juVe8oKYgCSexVZN_79k-tlLCUYJe" alt="Roamers — Find. Rectify. Solve." class="w-full h-32 object-contain bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest" data-stitch-original-src="532b40bb8fed270f===../../uploads/logo-3fd520.jpg">
+      </div>
+      <div class="flex flex-col gap-gutter-xs max-w-xs">
+        <h1 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-surface dark:text-dark-on-surface text-balance">Sign in with your phone</h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+          Report road issues using your camera and earn ₹1–₹10 once verified by local officials.
+        </p>
+      </div>
+    </header>
+
+    <!-- Phone Number Entry Card -->
+    <main class="flex-1 flex flex-col justify-center">
+      <!-- Step 1: Phone Number -->
+      <section id="phone-step" aria-label="Phone number login" class="rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-lg">
+        <!-- COMPONENT: input-field-icon -->
+        <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="w-full flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Mobile number</span>
+          <div class="flex items-center gap-gutter-sm">
+            <span class="inline-flex items-center justify-center min-h-[44px] px-gutter-md rounded bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant font-mono text-mono-sm text-light-on-surface dark:text-dark-on-surface tabular-nums">+91</span>
+            <input id="phone-input" type="tel" inputmode="numeric" maxlength="10" placeholder="98765 43210" aria-describedby="phone-hint" class="w-full min-h-[44px] px-gutter-md py-gutter-sm rounded bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant placeholder:dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant focus:border-light-primary focus:dark:border-dark-primary focus:ring-1 focus:ring-light-primary focus:dark:ring-dark-primary font-mono text-body-md tabular-nums">
+          </div>
+          <span id="phone-hint" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">We&#39;ll send a one-time 4-digit SMS code to verify your number.</span>
+        </label>
+
+        <!-- COMPONENT: button-primary -->
+        <button id="send-otp-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[44px] px-gutter-xl py-gutter-md rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary hover:bg-light-primary-container hover:dark:bg-dark-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">sms</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Send Verification Code</span>
+        </button>
+      </section>
+
+      <!-- Step 2: OTP Verification (hidden until code sent) -->
+      <section id="otp-step" aria-label="Enter verification code" class="hidden rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Enter 4-digit code</h2>
+            <p id="otp-sent-to" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">Sent to +91 98765 43210</p>
+          </div>
+          <button id="edit-phone-btn" type="button" class="inline-flex items-center justify-center min-h-[32px] px-gutter-md rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-primary dark:text-dark-primary border border-light-outline-variant dark:border-dark-outline-variant">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Edit</span>
+          </button>
+        </div>
+
+        <div class="grid grid-cols-4 gap-gutter-sm" role="group" aria-label="One-time passcode digits">
+          <input type="text" inputmode="numeric" maxlength="1" aria-label="Digit 1" value="4" class="h-12 text-center rounded bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant focus:border-light-primary focus:dark:border-dark-primary focus:ring-1 focus:ring-light-primary focus:dark:ring-dark-primary font-mono text-title-lg text-light-on-surface dark:text-dark-on-surface tabular-nums">
+          <input type="text" inputmode="numeric" maxlength="1" aria-label="Digit 2" value="8" class="h-12 text-center rounded bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant focus:border-light-primary focus:dark:border-dark-primary focus:ring-1 focus:ring-light-primary focus:dark:ring-dark-primary font-mono text-title-lg text-light-on-surface dark:text-dark-on-surface tabular-nums">
+          <input type="text" inputmode="numeric" maxlength="1" aria-label="Digit 3" value="2" class="h-12 text-center rounded bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant focus:border-light-primary focus:dark:border-dark-primary focus:ring-1 focus:ring-light-primary focus:dark:ring-dark-primary font-mono text-title-lg text-light-on-surface dark:text-dark-on-surface tabular-nums">
+          <input type="text" inputmode="numeric" maxlength="1" aria-label="Digit 4" value="1" class="h-12 text-center rounded bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant focus:border-light-primary focus:dark:border-dark-primary focus:ring-1 focus:ring-light-primary focus:dark:ring-dark-primary font-mono text-title-lg text-light-on-surface dark:text-dark-on-surface tabular-nums">
+        </div>
+
+        <a id="verify-otp-btn" href="../citizen-home/CitizenHome.html" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[44px] px-gutter-xl py-gutter-md rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary hover:bg-light-primary-container hover:dark:bg-dark-primary-container transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">verified_user</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Verify &amp; Continue</span>
+        </a>
+      </section>
+    </main>
+
+    <!-- Trust Footer -->
+    <footer class="flex flex-col items-center text-center gap-gutter-xs pb-gutter-md">
+      <div class="inline-flex items-center gap-gutter-xs text-light-on-surface-variant dark:text-dark-on-surface-variant">
+        <span class="material-symbols-outlined text-[16px] text-light-primary dark:text-dark-primary" aria-hidden="true">lock</span>
+        <span data-design-text-token="body-sm" class="font-body text-body-sm">Your phone number is used only for report updates and UPI rewards.</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var phoneStep = document.getElementById('phone-step');
+      var otpStep = document.getElementById('otp-step');
+      var sendOtpBtn = document.getElementById('send-otp-btn');
+      var editPhoneBtn = document.getElementById('edit-phone-btn');
+      var phoneInput = document.getElementById('phone-input');
+      var otpSentTo = document.getElementById('otp-sent-to');
+
+      if (sendOtpBtn && phoneStep && otpStep) {
+        sendOtpBtn.addEventListener('click', function () {
+          var val = (phoneInput && phoneInput.value.trim()) ? phoneInput.value.trim() : '98765 43210';
+          if (otpSentTo) otpSentTo.textContent = 'Sent to +91 ' + val;
+          phoneStep.classList.add('hidden');
+          otpStep.classList.remove('hidden');
+        });
+      }
+
+      if (editPhoneBtn && phoneStep && otpStep) {
+        editPhoneBtn.addEventListener('click', function () {
+          otpStep.classList.add('hidden');
+          phoneStep.classList.remove('hidden');
+        });
+      }
+    })();
+  </script>
+
+
+  <script>
+    (function () {
+      function syncLinks(isDark) {
+        var links = document.querySelectorAll('a[href]');
+        links.forEach(function (a) {
+          var href = a.getAttribute('href');
+          if (!href || href.startsWith('#') || href.startsWith('http') || href.startsWith('mailto:') || href.startsWith('tel:')) return;
+          if (href.indexOf('.html') === -1) return;
+          try {
+            var parts = href.split('#');
+            var baseAndQuery = parts[0].split('?');
+            var base = baseAndQuery[0];
+            var params = new URLSearchParams(baseAndQuery[1] || '');
+            if (isDark) {
+              params.set('theme', 'dark');
+            } else {
+              params.delete('theme');
+            }
+            var qs = params.toString();
+            a.setAttribute('href', base + (qs ? '?' + qs : '') + (parts[1] ? '#' + parts[1] : ''));
+          } catch (e) {}
+        });
+      }
+
+      function applyTheme(isDark, persist) {
+        document.documentElement.classList.toggle('dark', isDark);
+        if (persist) {
+          try {
+            localStorage.setItem('roamers_theme', isDark ? 'dark' : 'light');
+          } catch (e) {}
+        }
+        syncLinks(isDark);
+      }
+
+      window.__roamersApplyTheme = applyTheme;
+
+      var isDark = false;
+      try {
+        var urlParams = new URLSearchParams(window.location.search);
+        var urlTheme = urlParams.get('theme');
+        if (urlTheme === 'dark' || urlTheme === 'light') {
+          isDark = urlTheme === 'dark';
+          try { localStorage.setItem('roamers_theme', urlTheme); } catch (e) {}
+        } else {
+          isDark = localStorage.getItem('roamers_theme') === 'dark';
+        }
+      } catch (e) {}
+
+      applyTheme(isDark, false);
+    })();
+  </script>
+</body></html>
